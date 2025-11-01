@@ -1,0 +1,146 @@
+{
+  "text_only_questions": [
+    {
+      "id": "text_01",
+      "question": "Retrieve all cases with abnormalities in the CHEST",
+      "answer": "synpic15006.jpg, synpic18250.jpg, synpic18461.jpg, synpic21044.jpg, synpic29265.jpg, synpic31217.jpg, synpic31400.jpg, synpic32081.jpg, synpic49914.jpg, synpic50943.jpg",
+      "image_name": "",
+      "relevant_documents": ""
+    },
+    {
+      "id": "text_02",
+      "question": "Find cases with confirmed pneumothorax",
+      "answer": "synpic22097.jpg, synpic23803.jpg, synpic23989.jpg, synpic33102.jpg, synpic33378.jpg, synpic33422.jpg, synpic46539.jpg, synpic47974.jpg, synpic51774.jpg, synpic52767.jpg",
+      "image_name": "",
+      "relevant_documents": ""
+    },
+    {
+      "id": "text_03",
+      "question": "Show me examples of cases with cardiomegaly",
+      "answer": "synpic15006.jpg, synpic16810.jpg, synpic18651.jpg, synpic28987.jpg, synpic42210.jpg, synpic46976.jpg, synpic52988.jpg",
+      "image_name": "",
+      "relevant_documents": ""
+    },
+    {
+      "id": "text_04",
+      "question": "Get cases where the trachea is deviated",
+      "answer": "synpic24538.jpg, synpic42210.jpg, synpic51774.jpg",
+      "image_name": "",
+      "relevant_documents": ""
+    },
+    {
+      "id": "text_05",
+      "question": "Find chest X-rays showing pulmonary edema",
+      "answer": "synpic18651.jpg",
+      "image_name": "",
+      "relevant_documents": ""
+    },
+    {
+      "id": "text_06",
+      "question": "Retrieve cases discussing pleural effusion",
+      "answer": "synpic17145.jpg, synpic25587.jpg, synpic40520.jpg, synpic46539.jpg, synpic52988.jpg",
+      "image_name": "",
+      "relevant_documents": ""
+    },
+    {
+      "id": "text_07",
+      "question": "Retrieve cases with actual mass or lesion located in brain",
+      "answer": "synpic20375.jpg, synpic34836.jpg, synpic34922.jpg, synpic35191.jpg, synpic40096.jpg, synpic42951.jpg, synpic44995.jpg, synpic45634.jpg, synpic46062.jpg, synpic46764.jpg, synpic47964.jpg, synpic48091.jpg, synpic49027.jpg, synpic49862.jpg, synpic50848.jpg, synpic51212.jpg, synpic51282.jpg, synpic51383.jpg, synpic51709.jpg, synpic52732.jpg, synpic53033.jpg, synpic53287.jpg, synpic53867.jpg, synpic55245.jpg, synpic55286.jpg, synpic55317.jpg, synpic55583.jpg, synpic56116.jpg, synpic56799.jpg, synpic56841.jpg, synpic57237.jpg, synpic57368.jpg, synpic57520.jpg, synpic57935.jpg, synpic58547.jpg, synpic59131.jpg, synpic59356.jpg, synpic59536.jpg, synpic60096.jpg, synpic60254.jpg, synpic9872.jpg",
+      "image_name": "",
+      "relevant_documents": ""
+    },
+    {
+      "id": "text_08",
+      "question": "List cases where patient was given oral contrast",
+      "answer": "synpic22020.jpg, synpic28180.jpg, synpic34713.jpg, synpic39088.jpg",
+      "image_name": "",
+      "relevant_documents": ""
+    },
+    {
+      "id": "text_09",
+      "question": "Get me cases with confirmed fractures",
+      "answer": "synpic100132.jpg, synpic34449.jpg",
+      "image_name": "",
+      "relevant_documents": ""
+    },
+    {
+      "id": "text_10",
+      "question": "Patients with confirmed skull fracture",
+      "answer": "",
+      "image_name": "",
+      "relevant_documents": ""
+    }
+  ],
+  "image_based_questions": [
+    {
+      "id": "img_01",
+      "image_name": "img_01.jpg",
+      "question": "What is wrong with these lungs?",
+      "answer": "There is airspace consolidation on the left side",
+      "relevant_documents": "synpic29265.jpg"
+    },
+    {
+      "id": "img_02",
+      "image_name": "img_02.jpg",
+      "question": "Is the trachea in the chest midline?",
+      "answer": "yes",
+      "relevant_documents": "synpic28602.jpg"
+    },
+    {
+      "id": "img_03",
+      "image_name": "img_03.jpg",
+      "question": "Is this a chest x-ray?",
+      "answer": "yes",
+      "relevant_documents": "synpic42202.jpg"
+    },
+    {
+      "id": "img_04",
+      "image_name": "img_04.jpg",
+      "question": "Can you see an aortic aneurysm in this scan?",
+      "answer": "yes",
+      "relevant_documents": "synpic42202.jpg"
+    },
+    {
+      "id": "img_05",
+      "image_name": "img_05.jpg",
+      "question": "Do you see any midline shift in the brain? Yes/No?",
+      "answer": "Yes",
+      "relevant_documents": "synpic55245.jpg"
+    },
+    {
+      "id": "img_06",
+      "image_name": "img_06.jpg",
+      "question": "Do you see cardiomegaly present in the scan?",
+      "answer": "yes",
+      "relevant_documents": "synpic15006.jpg"
+    },
+    {
+      "id": "img_07",
+      "image_name": "img_07.jpg",
+      "question": "Does the mass have a well-defined border?",
+      "answer": "Yes",
+      "relevant_documents": "synpic26925.jpg"
+    },
+    {
+      "id": "img_08",
+      "image_name": "img_08.jpg",
+      "question": "Where is the evidence of a pleural effusion?",
+      "answer": "Right side",
+      "relevant_documents": "synpic40520.jpg"
+    },
+    {
+      "id": "img_09",
+      "image_name": "img_09.jpg",
+      "question": "What is the pathology shown in the scan?",
+      "answer": "Left Apical Pneumothorax",
+      "relevant_documents": "synpic23989.jpg"
+    },
+    {
+      "id": "img_10",
+      "image_name": "img_10.jpg",
+      "question": "Is/Are there cytotoxic edema in the patient's right temporal lobe?",
+      "answer": "Yes",
+      "relevant_documents": "synpic39757.jpg"
+    }
+  ]
+}
